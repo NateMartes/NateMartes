@@ -14,8 +14,11 @@ Let me teach you, big Oaf…. It’s not that there are things that science can�
 You look for the rules behind those things. 
 Science is just a name for the steady, pain-in-the-ass effort that goes behind it.
  - Senku Ishigami (Dr. Stone)
- 
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⢺⡽⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+```
+
+<table>
+<tr>
+<td valign="middle"><pre>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⢺⡽⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠶⣭⢷⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣠⣤⢶⣺⣽⣳⢶⣲⢦⣤⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⢀⣤⢤⡤⣴⣤⣀⡀⠀⢀⣴⡞⣷⡹⣎⠷⣯⢶⣯⢿⣽⡻⣾⢽⣻⢦⡀⢠⣀⣠⣤⣤⠶⣤⢤⡀
@@ -33,8 +36,27 @@ Science is just a name for the steady, pain-in-the-ass effort that goes behind i
 ⠀⠀⠀⠀⠀⠀⠀⠀⢀⡰⣵⣿⣿⢿⣣⣎⣴⣫⣟⣿⣿⣿⣿⣷⣯⢿⢧⡀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠈⢀⠉⡺⢿⣿⣿⢿⣿⣿⡟⣿⡟⣿⣯⣞⣯⢋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⡹⢧⣿⣿⣿⣿⡿⣟⣳⣿⣟⣾⢳⣯⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠱⢻⣽⠾⠛⠛⠛⠛⠚⠛⠛⠻⢞⣿⡎⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀                 
-```
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠱⢻⣽⠾⠛⠛⠛⠛⠚⠛⠛⠻⢞⣿⡎</pre></td>
+<td valign="middle"><pre>█▀▀▀▀▀█ ██ ▀▀ █  ▄▀▀▀▀ █▄ █▀▀▀▀▀█
+█ ███ █ ▄ ▄▀▀▀▀ ▀ █  ▄ ▄▄ █ ███ █
+█ ▀▀▀ █  █▀▀█▀▄▄█▄█  █▀█▀ █ ▀▀▀ █
+▀▀▀▀▀▀▀ █▄█▄█ ▀▄█▄█▄▀ █ █ ▀▀▀▀▀▀▀
+█ ██▄█▀▀▄ ▄█ ▄█▀███▄▄▀▄█▀ █▄ █▄██
+▄▀▄█ ▀▀▀ ██▄▄▀ ▄█▄▀ ████▄█▀█▀█ ▀█
+ ▄▄▀▄ ▀██ ▀▄▀▄█▀▀  ▀█▀▀█▀█▄ ▀█ ▄
+ █ █▀▄▀██▀▀▄▄██▄  ▀▀▀▄▄▄▀▄█▄██▄
+ ▄█▀█▄▀▄▀▀ ▀▄▀▄▄    ▀▀▀▄ ▀█ ██  ▄
+ █▀█▀ ▀█▄ █▀▄▄▀▀▄▄█ ▀▀▄ ▄▀▄▀█ ▀█▄
+█  █▀█▀▀▄▄▀▀▄▄█▄█▄ ▀▄▄█▄     ▀▀ █
+ ▄██▄▀▀ ▀██▀▀  █  █▀█ █▀ ▀█ ▀ ▀▀█
+▀  ▀▀ ▀▀█▀█ ▄ ▄▄█▀▄█ ▄█▀█▀▀▀█▄ ▄▀
+█▀▀▀▀▀█ █▀ ▀▄▀▀▄ ███ ▀ ██ ▀ █▄▄▀▄
+█ ███ █ ▄█  ▀██ █▀▀▄  ███▀▀█▀▄███
+█ ▀▀▀ █ ▀██▀█▄█▀▀█▄ █▀█▀▀███▄▀▀ ▄
+▀▀▀▀▀▀▀ ▀   ▀ ▀ ▀▀▀▀ ▀ ▀ ▀  ▀ ▀</pre></td>
+</tr>
+</table>
+
 ---
 ### Cool Tech I Like/Use
 ![Tech Icons](https://skillicons.dev/icons?i=react,nextjs,tailwind,go,python,docker,kubernetes,aws,terraform,neovim,spring,ansible,githubactions&theme=dark)
